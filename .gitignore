@@ -1,0 +1,14 @@
+# etorno virtual 
+venv/
+.venv/
+
+# archivos python
+_pycache_/
+*.pyc
+
+#pytest
+.pytest_cache/
+
+#visual studio code 
+.vscode/
+.claude/
